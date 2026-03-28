@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #fff;
+}
+
+header {
+    padding: 10px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+
+.logo-circle img {
+    width: 60px;
+}
+
+.hero {
+    height: 600px;
+    background: url('hero-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+.btn-main {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+h2 {
+    color: red;
+    font-size: 36px;
+    margin: 40px 0;
+}
+
+.bio-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.bio-card {
+    background-color: red;
+    color: white;
+    padding: 20px;
+    width: 30%;
+    border: 3px solid black;
+    text-align: left;
+    font-size: 13px;
+}
+
+.bio-card h3 {
+    text-align: center;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+}
+
+.album-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.album-item img {
+    width: 250px;
+    height: 350px;
+    border: 3px solid black;
+    object-fit: cover;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+.about-text {
+    flex: 1;
+    color: red;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+}
+
+.about-image img {
+    width: 250px;
+}
+
+.contact {
+    margin-top: 50px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 20px auto;
+    gap: 10px;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 2px solid black;
+    font-weight: bold;
+    color: red;
+}
+
+form textarea {
+    height: 150px;
+}
+
+form button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-info {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+    margin-top: 40px;
+}
